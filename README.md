@@ -1,16 +1,10 @@
-# React + Vite
+a. Página Inicial: Muestren sus datos personales, incluyendo una foto 2x2, nombre, apellido y correo electrónico.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+b. Sumadora: Una página donde se puedan sumar dos números y mostrar el resultado.
 
-Currently, two official plugins are available:
+c. Traductor de Números a Letras: Ingresen un número del 1 al 1000 y muestren ese número en letras en español. (No se permite el uso de APIs; la pérdida de puntos aplicará si se detecta su uso).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+d. Tabla de Multiplicar: Un programa que acepte un número y muestre su tabla de multiplicar hasta el 13.
 
-## React Compiler
+e. Experiencia Personal: Una vista donde muestren un video de YouTube explicando su experiencia al realizar esta tarea. En el video deben aparecer en una esquina su rostro mientras explica, y no debe durar más de 5 minutos.
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
